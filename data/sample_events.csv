@@ -1,0 +1,11 @@
+event_id,timestamp_utc,user,src_ip,country,action,status,amount
+EVT-001,2026-11-26T10:15:00Z,ana.rojas,190.161.45.10,CL,login,success,0
+EVT-002,2026-11-26T10:18:12Z,ana.rojas,190.161.45.10,CL,transfer,success,45000
+EVT-003,2026-11-26T10:20:05Z,carlos.perez,201.214.12.88,CL,login,failed,0
+EVT-004,2026-11-26T10:20:19Z,carlos.perez,201.214.12.88,CL,login,failed,0
+EVT-005,2026-11-26T10:20:31Z,carlos.perez,201.214.12.88,CL,login,failed,0
+EVT-006,2026-11-26T10:20:44Z,carlos.perez,201.214.12.88,CL,login,failed,0
+EVT-007,2026-11-26T10:22:00Z,ana.rojas,85.214.132.117,DE,login,success,0
+EVT-008,2026-11-26T10:23:10Z,ana.rojas,85.214.132.117,DE,transfer,success,950000
+EVT-009,2026-11-26T11:05:00Z,diego.soto,190.45.102.30,CL,login,success,0
+EVT-010,2026-11-26T11:07:45Z,diego.soto,190.45.102.30,CL,transfer,success,1200001
